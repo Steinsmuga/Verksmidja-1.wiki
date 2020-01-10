@@ -1,1 +1,1 @@
-Steinn Þorkelsson - Tækniskólinn - Verksmiðja 1
+Steinn Þorkelsson - Tækniskólinn - Tölvubraut - Verksmiðja 1
