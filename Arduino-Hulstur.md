@@ -8,4 +8,4 @@
 * Hanna lok sem að passar.
 * Festa Arduino brettið í hulstrinu
 
-**Verkferlið**: Tinkercad var notað við hönnunina á hulstrinu. Ég notaði "adjustable Box" úr shape generator sem grunnin á hönnuninni. 
+**Verkferlið**: Tinkercad var notað við hönnunina á hulstrinu. Ég notaði "adjustable Box" úr shape generator sem grunnin á hönnuninni. Tilbúið arduino bretti í Tinkercad og einnig alvöru bretti voru notuð sem viðmið á hönnuninni.
