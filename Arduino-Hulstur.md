@@ -8,7 +8,7 @@
 * Hanna lok sem að passar.
 * Festa Arduino brettið í hulstrinu
 
-**Verkferlið**: Tinkercad var notað við hönnunina á hulstrinu. AdjustableB Box úr shape generator var notaður sem grunnurinn á hönnuninni. Tilbúið arduino bretti í Tinkercad og einnig alvöru bretti voru notuð sem viðmið á hönnuninni. Ég bætti við 4 stöndum til þess að lyfta brettinu 2 millimetrum upp frá botninum og tvö op fyrir tengjum á brettinu til þess að létta aðgengi á bæði lokinu á hulstrinu. Brettið er fest með litlum bút í stað þess að nota skrúfur svo það sé auðveldara að taka og setja brettið í hulstrið. Lokið er fest með núningi (friction fit).
+**Verkferlið**: Tinkercad var notað við hönnunina á hulstrinu. Adjustable Box úr shape generator var notaður sem grunnurinn á hönnuninni. Tilbúið arduino bretti í Tinkercad og einnig alvöru bretti voru notuð sem viðmið á hönnuninni. Ég bætti við 4 stöndum til þess að lyfta brettinu 2 millimetrum upp frá botninum og tvö op fyrir tengjum á brettinu til þess að létta aðgengi á bæði lokinu á hulstrinu. Brettið er fest með litlum bút í stað þess að nota skrúfur svo það sé auðveldara að taka og setja brettið í hulstrið. Lokið og hulstrið er fest saman með núningi (friction fit).
  
 [Tinkercad Verkefnið](https://www.tinkercad.com/things/cLp1CBOphk3-sizzling-stantia/edit)
 
