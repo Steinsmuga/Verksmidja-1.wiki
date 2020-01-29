@@ -21,3 +21,6 @@
 ![Lok og hulstur](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni%201/Myndir/Myndir/FInalproduct.PNG?raw=true)
 ![Lok og Hulstur2](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni%201/Myndir/Myndir/FInalproduct2.PNG?raw=true)
 
+**Myndir af lokaprentinu (lokið passar ekki)**
+![Hlið1](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni%201/Myndir/Lokaprent/Lokaprent%20hlið1.jpg)
+![Hlið2](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni%201/Myndir/Lokaprent/lokaprent%20hlið2.jpg)
