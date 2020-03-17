@@ -33,5 +33,5 @@
 
 ![Tabbed Box Maker stillingar](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Tabbed_box_stillingar.JPG)
 
-* **Loka Niðurstaða:**
+* **Loka hönnun:**
 ![Laserbox](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.png)
