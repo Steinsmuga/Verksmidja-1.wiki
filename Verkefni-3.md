@@ -10,7 +10,7 @@
 
 [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_þ_Logo_final.svg)
 
-**Loka hönnun:**
+* **Loka hönnun:**
 
 ![Logo mynd](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_logo_final.JPG)
 
@@ -29,9 +29,9 @@
 
 [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.svg)
 
-**Tabbed box stillingar:**
+* **Tabbed box stillingar:**
 
 ![Tabbed box stillingar](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Tabbed_box_stillingar.JPG)
 
-**Loka Niðurstaða:**
+* **Loka Niðurstaða:**
 ![Laserbox](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.png)
