@@ -1,11 +1,11 @@
 # Verkefni 3
 
 ## A Logo
-* Þetta logo var hannað í Adobe Illustrator
+* Logoið var hannað í Adobe Illustrator
 * **Verkeferlið**
     * Bjó til þrjá hringi og stillti þá þannig að þeir yrðu sporöskjulegir 
-    * Gerði fill á ysta og innsta hringinn.
-    * Bætti svo vi 4 punktum við ysta hringinn og myndaði þá eins og hjalir með curves
+    * Gerði fill í svörtum lit á ysta og innsta hringinn.
+    * Bætti svo við 4 punktum við ysta hringinn og myndaði þá eins og hjalir með curves
     * Skrifaði inn textann í 12 punkta stærð og setti hann í miðjuna
 
 [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_þ_Logo_final.svg)
@@ -29,9 +29,9 @@
 
 [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.svg)
 
-* **Tabbed box stillingar:**
+* **Tabbed Box Maker stillingar:**
 
-![Tabbed box stillingar](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Tabbed_box_stillingar.JPG)
+![Tabbed Box Maker stillingar](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Tabbed_box_stillingar.JPG)
 
 * **Loka Niðurstaða:**
 ![Laserbox](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.png)
