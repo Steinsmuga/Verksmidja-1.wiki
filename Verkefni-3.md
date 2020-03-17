@@ -8,7 +8,7 @@
     * Bætti svo við 4 punktum við ysta hringinn og myndaði þá eins og hjalir með curves
     * Skrifaði inn textann í 12 punkta stærð og setti hann í miðjuna
 
-[.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_þ_Logo_final.svg)
+* [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_þ_Logo_final.svg)
 
 * **Loka hönnun:**
 
@@ -27,7 +27,7 @@
     * Importaði textann í inkscape
     * Breytti stærðinni á textanum og gerði hann rauðan(til þess að laser vélin brennimerki textann)
 
-[.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.svg)
+* [.svg niðurhal](https://github.com/Steinsmuga/Verksmidja-1/blob/master/Verkefni-3/Steinn_%C3%9E_Laserbox_final.svg)
 
 * **Tabbed Box Maker stillingar:**
 
