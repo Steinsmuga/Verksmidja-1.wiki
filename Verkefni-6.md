@@ -14,4 +14,4 @@
       * **Svar:**  NPN Tranistor stendur fyrir Negative-Positive-Negative Transistor og PNP stendur fyrir Positive-Negative-Positive Tranistor.
 
 ### **Liður 2:**
-    * [Linkur að tinkercad verkefni](https://letterboxd.com/)
+  * [linkur að tinkercad verkefni](https://letterboxd.com/)
