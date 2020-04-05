@@ -15,3 +15,7 @@
 
 ### **Liður 2:**
   * [linkur að tinkercad verkefni](https://letterboxd.com/)
+### **Liður 3:**
+   1. **Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?**
+      
+   1. **Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?**
