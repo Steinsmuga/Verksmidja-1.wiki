@@ -11,7 +11,7 @@
    1. **Hvað gerir transistor?**
       * **Svar:**  Transistor er hálfleiðari sem er notaður til þess að magna upp rafmagn eða skipta um rafræn merki(on/off 0/1). Hann er samsettur úr hálfleiðandi efni og er yfirlett með að minnsta kosti þjrú rafskaut til að tengjast ytri rafrásinni.
    1. **Hver er munurinn á NPN og PNP transistorum?**
-      * **Svar:**  NPN Tranistor stendur fyrir Negative-Positive-Negative Transistor og PNP stendur fyrir Positive-Negative-Positive Tranistor.
+      * **Svar:**  NPN Tranistor stendur fyrir Negative-Positive-Negative Transistor og PNP stendur fyrir Positive-Negative-Positive Tranistor. NPN Tranistor hleypur rafmagni í gegn þegar að hann fær í rafmagn í base pinnann. PNP Tranistor stoppar rafflæðið ef að hann fær í rafmagn base pinnann.
 
 ### **Liður 2:**
   * [Linkur að tinkercad DC mótor verkefni]( https://www.tinkercad.com/things/4ZrOxAIUbhs )
@@ -49,5 +49,5 @@
     3. Stýrimótor.
           * **Svar:** Stýrimótorar eru notaðir í autofocus á myndavélum, til þess að stýra útlimum í vélmennum, staðsetningu á loftneti, sjálfvirkum hurðum o.s.frv.
 4. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
-    * **Svar:** Mótrinn myndi snúast 90 gráður.
+    * **Svar:** Mótorinn myndi snúast 90 gráður.
  
