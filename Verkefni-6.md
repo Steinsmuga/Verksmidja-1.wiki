@@ -23,7 +23,7 @@
 ### **Liður 4:**
   * [Linkur að Verklegu DC mótor](https://youtu.be/ptcVm60CB2Y)
     
-## 6.2: Servo Motors (5%)
+## 6.2: Servo Motors
 
 
 1. Fylgdu [Lesson 14. Servo Motors](https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors) og settu hann upp í:
