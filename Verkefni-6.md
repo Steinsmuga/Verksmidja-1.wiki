@@ -14,13 +14,40 @@
       * **Svar:**  NPN Tranistor stendur fyrir Negative-Positive-Negative Transistor og PNP stendur fyrir Positive-Negative-Positive Tranistor.
 
 ### **Liður 2:**
-  * [Linkur að tinkercad verkefni]( https://www.tinkercad.com/things/4ZrOxAIUbhs )
+  * [Linkur að tinkercad DC mótor verkefni]( https://www.tinkercad.com/things/4ZrOxAIUbhs )
 ### **Liður 3:**
    1. **Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?**
       * **Svar:** Pwm signal sendir röð af on eða off merkjum. On væri þá t.d. 5 volt og off væri 0 volt. Ef að on og off merkin er á jafn lengi (%50 hvor) þá myndi Dc mótorinn fá helmingi minni spennu eða 2.5 volt frá brettinu í stað 5 volta og þar af leiðandi myndi hann hægja á sér.
    2. **Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?**
         * **Svar:** Ef að ég myndi tengja DC Mótorinn beint í Arduino brettið þá ég hættu á því að skemma það. Arduino brettið getur sjálft ekki veitt aflið sem að DC mótorinn þarf beint. Transistorinn er notaður sem rofi sem að notar lítið amper frá brettinu og notar það til þess að stjórna mikið stærri amperinn í mótornum. Viðnámið er tengt í transistorinn til þess að minnka aflið sem að fer beint í transistorinn. Díóðan leyfir rafmagninu bara að flæða í eina átt. Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða tranistorinn. Díóðan verndar gegn þessu með því að skammhlaupa afturstrauminn frá mótornum.
 ### **Liður 4:**
-  * [Linkur Verklegu Dc mótor verkfni ](https://youtu.be/ptcVm60CB2Y)
+  * [Linkur að Verklegu DC mótor](https://youtu.be/ptcVm60CB2Y)
     
-## **6.2: Servo Motors**
+## 6.2: Servo Motors (5%)
+
+
+1. Fylgdu [Lesson 14. Servo Motors](https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors) og settu hann upp í:
+
+   1. TinkerCad.
+       * [Sweep](https://www.tinkercad.com/things/bnDQIUGGr5V)
+       * [Knob](https://www.tinkercad.com/things/iTC7dDrUpBj)
+   2. Verklega
+       * [Sweep](https://youtu.be/0Tjf8Tb719g)
+       * [Knob](https://youtu.be/cTX8Qx7M318)
+   
+2. Svaraðu eftirfarandi spurningum:
+
+   1. Afhverju er heppilegt að nota rafþéttir með servo motor?
+    * **Svar:**
+   2. Hver er munurinn á batterí og rafþéttir (capacitor)?
+    * **Svar:**
+3. Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar: 
+    1. Hefðbundinn DC mótor.
+       * **Svar:**
+    2. Skrefmótor.
+       * **Svar:**
+    3. Stýrimótor.
+          * **Svar:**
+4. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
+    * **Svar:**
+ 
