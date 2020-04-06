@@ -19,7 +19,7 @@
    1. **Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?**
       * **Svar:** Pwm signal sendir röð af on eða off bylgjum (square wave). On væri þá t.d. 5 volt og off væri 0 volt. Ef að on og off merkin er á jafn lengi (%50 hvor) þá myndi Dc mótorinn fá helmingi minni spennu eða 2.5 volt frá brettinu í stað 5 volta og þar af leiðandi myndi hann hægja á sér.
    2. **Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?**
-        * **Svar:** Ef að ég myndi tengja DC Mótorinn beint í Arduino brettið þá ég hættu á því að skemma það. Arduino brettið getur sjálft ekki veitt aflið sem að DC mótorinn þarf beint. Transistorinn er notaður sem rofi sem að notar lítð rafmagn frá brettinu og notar það til þess að stjórna mikið stærri orkuna í mótornum. Viðnámið er tengt í transistorinn til þess að minnka aflið sem að fer beint í transistorinn. Díóðan leyfir rafmagninu bara að flæða í eina átt. Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða tranistorinn. Díóðan verndar gegn þessu með því að skammhlaupa afturstrauminn frá mótornum.
+        * **Svar:** Ef að ég myndi tengja DC Mótorinn beint í Arduino brettið þá á ég hættu á því að skemma það. Arduino brettið getur sjálft ekki veitt aflið sem að DC mótorinn þarf beint. Transistorinn er notaður sem rofi sem að notar lítð rafmagn frá brettinu og notar það til þess að stjórna mikið stærri orkuna í mótornum. Viðnámið er tengt í transistorinn til þess að minnka aflið sem að fer beint í transistorinn (svo hann skemmist ekki heldur). Díóðan leyfir rafmagninu bara að flæða í eina átt. Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða tranistorinn. Díóðan verndar gegn þessu með því að skammhlaupa afturstrauminn frá mótornum.
 ### **Liður 4:**
   * [Linkur að Verklegu DC mótor](https://youtu.be/ptcVm60CB2Y)
     
@@ -38,7 +38,7 @@
 2. Svaraðu eftirfarandi spurningum:
 
    1. Afhverju er heppilegt að nota rafþéttir með servo motor?
-    * **Svar:** Servo mótor dregur töluvert af krafti þegar hann er að ræsa sér. Þessi skyndilega mikla eftirspurn af rafmagni  getur verið nóg til að lækka spennuna á Arduino brettinu, svo að hann endurstillir sig. Þá er gott að setja rafþétti á mill 5v og GND á brauðbrettinu. Rafþéttirinn geymir ís sér rafmagn sem að servo mótorinn getur svo notað þegar hann er að ræsa sér. 
+    * **Svar:** Servo mótor dregur töluvert af krafti þegar hann er að ræsa sér. Þessi skyndilega mikla eftirspurn af rafmagni  getur verið nóg til að lækka spennuna á Arduino brettinu svo að hann endurstillir sig. Þá er gott að setja rafþétti á mill 5v og GND á brauðbrettinu. Rafþéttirinn geymir í sér rafmagn sem að servo mótorinn getur svo notað þegar hann er að ræsa sér. 
    2. Hver er munurinn á batterí og rafþéttir (capacitor)?
     * **Svar:** Rafhlaða geymir raforku í formi efnaorku (Lithium eða Alkaline til dæmis) en rafþéttir geymir raforku á segulsviði. Þess vegna geyma rafhlöður mikið af hleðslu en þær hlaðast og afhlaðast mjög hægt. Gott er að nota rafþétti í rafrás þegar að einhver hlutur krefst skyndilega mikillar orku.
 3. Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar: 
